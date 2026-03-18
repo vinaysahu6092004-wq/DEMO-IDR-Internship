@@ -1,0 +1,11 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cube -->
+  <polygon points="100,20 160,60 100,100 40,60" fill="#FF6B00"></polygon>
+  <polygon points="40,60 100,100 100,160 40,120" fill="#000"></polygon>
+  <polygon points="160,60 100,100 100,160 160,120" fill="#333"></polygon>
+
+  <!-- Text -->
+  <text x="100" y="190" font-size="14" text-anchor="middle" fill="#000">
+    IDR
+  </text>
+</svg>

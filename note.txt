@@ -1,0 +1,3 @@
+I used ChatGPT to assist with structuring the layout and generating initial design ideas. The final implementation, styling decisions, and structure were refined manually to ensure clarity, responsiveness, and alignment with modern web design practices.
+
+The design focuses on minimalism and clarity, using a strong contrast (black, white, and orange) to reflect a professional and technology-driven identity. The layout is structured to guide users through IDR’s mission, services, and engagement clearly.
